@@ -33,7 +33,41 @@ For the iPhone app (iOS 17 or newer), set your own development team in the Xcode
 
 ## Architecture
 
-A small Swift app provides window, hotkey and system access. The interface is a React app inside a web view, and both exchange messages.
+```mermaid
+flowchart TB
+    USER(["User"])
+    AI["AI assistants"]
+
+    subgraph mac["Theia on the Mac"]
+        UI["Interface<br/>React in a web view"]
+        SHELL["Swift app<br/>hotkey, window, app index"]
+        TOOLS["Theia tools<br/>search, projects, inbox, planner"]
+        AGENT["Command agent<br/>rules, Claude Code, local Qwen"]
+        MCP["Local server, 127.0.0.1<br/>MCP and widget data"]
+        WIDGET["Desktop widget"]
+    end
+
+    PHONE["iPhone app and widget"]
+    GIT["GitHub and local clones"]
+    CAL["Apple Calendar"]
+    GAIA["Gaia<br/>memory and suggestions"]
+
+    USER -->|"⌥ Space"| SHELL
+    SHELL <-->|"messages"| UI
+    UI -->|"plain-language command"| AGENT
+    AGENT --> TOOLS
+    SHELL --> TOOLS
+    AI -->|"MCP"| MCP
+    MCP --> TOOLS
+    WIDGET -->|"HTTP"| MCP
+    TOOLS --> GIT
+    TOOLS <-->|"inbox, planner, decisions"| GAIA
+    CAL -->|"appointments"| SHELL
+    SHELL -->|"calendar sync"| GAIA
+    PHONE -->|"private network"| GAIA
+```
+
+A small Swift app provides window, hotkey and system access. The interface is a React app inside a web view, and both exchange messages. The command agent and external AI assistants use the same set of tools, so a typed command and an MCP call do the same thing.
 
 | Path | Purpose |
 |---|---|
