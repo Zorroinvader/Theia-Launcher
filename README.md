@@ -27,7 +27,7 @@ swift run                   # development
 ./scripts/make-app.sh       # install to ~/Applications/Theia.app
 ```
 
-Inbox and planner need a running Gaia server. Launcher and projects work without it.
+Inbox and planner need a running [Gaia](https://github.com/Zorroinvader/Gaia) server. The AI assistants whose notes end up there are connected through [IRIS](https://github.com/Zorroinvader/IRIS). Launcher and projects work without it.
 
 For the iPhone app (iOS 17 or newer), set your own development team in the Xcode project and run `./scripts/make-ios.sh`.
 
