@@ -1,0 +1,11 @@
+.build/
+build/
+.swiftpm/
+.pnpm-store/
+*.xcodeproj
+!ios/TheiaPhone.xcodeproj/
+!ios/TheiaPhone.xcodeproj/**
+xcuserdata/
+ios/build/
+ios/Shared/ProjectSnapshot.swift
+.DS_Store

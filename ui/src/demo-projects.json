@@ -1,0 +1,171 @@
+[
+  {
+    "name": "Theia",
+    "lang": "Swift",
+    "date": "2026-12-19T17:11:24Z",
+    "commits": [
+      {
+        "text": "feat: Theia mit Projektauswahl für GitHub-Repos",
+        "date": "2026-12-19T17:11:19Z",
+        "sha": "9e99652"
+      }
+    ]
+  },
+  {
+    "name": "MusicLab",
+    "lang": "HTML",
+    "date": "2026-10-09T17:19:36Z",
+    "commits": [
+      {
+        "text": "Demo library: 25 genre songs, each with its own picture tied to the m…",
+        "date": "2026-10-09T17:19:30Z",
+        "sha": "bb0e9c6"
+      },
+      {
+        "text": "One toolbox for both workrooms; fix start-up crash in the Visualisati…",
+        "date": "2026-10-07T22:40:08Z",
+        "sha": "053f56a"
+      },
+      {
+        "text": "our usage limit was reached, so I'm stopping here: the toolbox itself…",
+        "date": "2026-10-07T22:14:29Z",
+        "sha": "4ef0251"
+      },
+      {
+        "text": "Timeline and bottom bar follow the open workroom",
+        "date": "2026-10-07T22:08:12Z",
+        "sha": "65ee732"
+      },
+      {
+        "text": "Redesign the toolbox: workrooms, instruments with two faces, one search",
+        "date": "2026-10-07T21:57:12Z",
+        "sha": "30c49e1"
+      },
+      {
+        "text": "Fix the page growing wider than the window; clearer strips; punchcard…",
+        "date": "2026-10-07T21:33:27Z",
+        "sha": "bed4e2a"
+      },
+      {
+        "text": "Arrange clips on the timeline: move, copy, resize, duplicate, delete",
+        "date": "2026-10-07T21:23:23Z",
+        "sha": "86c1047"
+      },
+      {
+        "text": "Lay code out with functions under their pattern; expandable instrumen…",
+        "date": "2026-10-07T21:14:31Z",
+        "sha": "6fb52f1"
+      },
+      {
+        "text": "Draw every visual as a small strip under its pattern",
+        "date": "2026-10-07T21:07:57Z",
+        "sha": "7fd3a7a"
+      }
+    ]
+  },
+  {
+    "name": "aesthetic-art-site",
+    "lang": "Svelte",
+    "date": "2026-05-19T21:56:43Z",
+    "commits": [
+      {
+        "text": "Merge Raumplanung attic aesthetic with TV/YouTube room experience.",
+        "date": "2026-05-19T21:56:34Z",
+        "sha": "85121c5"
+      },
+      {
+        "text": "Initial commit: SvelteKit aesthetic art site with 3D room experience.",
+        "date": "2026-05-18T19:40:41Z",
+        "sha": "1e7a2cc"
+      }
+    ]
+  },
+  {
+    "name": "T1APP",
+    "lang": "Kotlin",
+    "date": "2025-06-17T01:02:15Z",
+    "commits": [
+      {
+        "text": "Refactor: Expand controls and enhance Bluetooth logic",
+        "date": "2025-06-17T01:02:30Z",
+        "sha": "ae6a3db"
+      },
+      {
+        "text": "Refactor: Expand controls and enhance Bluetooth logic",
+        "date": "2025-06-17T00:35:20Z",
+        "sha": "52954a7"
+      },
+      {
+        "text": "Second Blinker",
+        "date": "2025-06-16T23:14:08Z",
+        "sha": "e01fb30"
+      },
+      {
+        "text": "first",
+        "date": "2025-06-16T20:38:13Z",
+        "sha": "902ac84"
+      }
+    ]
+  },
+  {
+    "name": "T1APP_ESP",
+    "lang": "C++",
+    "date": "2025-06-17T00:34:30Z",
+    "commits": [
+      {
+        "text": "Add Servo library dependencies to platformio.ini",
+        "date": "2025-06-17T00:34:46Z",
+        "sha": "9a200fa"
+      },
+      {
+        "text": "first",
+        "date": "2025-06-16T23:21:17Z",
+        "sha": "6fb1143"
+      },
+      {
+        "text": "first commit",
+        "date": "2025-06-16T23:20:58Z",
+        "sha": "9ca3d6d"
+      }
+    ]
+  },
+  {
+    "name": "musix",
+    "lang": "",
+    "date": "2024-12-09T18:47:38Z",
+    "commits": [
+      {
+        "text": "first commit",
+        "date": "2024-12-09T18:44:40Z",
+        "sha": "70666ee"
+      }
+    ]
+  },
+  {
+    "name": "Webdev",
+    "lang": "JavaScript",
+    "date": "2024-02-22T22:39:40Z",
+    "commits": [
+      {
+        "text": "basline",
+        "date": "2024-02-22T22:39:26Z",
+        "sha": "acb9128"
+      },
+      {
+        "text": "cat",
+        "date": "2024-02-22T22:35:03Z",
+        "sha": "6af157f"
+      },
+      {
+        "text": "fisrt commit",
+        "date": "2024-02-22T19:46:02Z",
+        "sha": "7d7dab7"
+      },
+      {
+        "text": "first commit",
+        "date": "2024-02-22T19:38:23Z",
+        "sha": "82a850c"
+      }
+    ]
+  }
+]
